@@ -1,0 +1,302 @@
+[
+  {
+    "op": "pre_split_mixes",
+    "name": "n1-normal",
+    "tokens": 1,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n2-zero_sign",
+    "tokens": 2,
+    "bucket": "zero_sign",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n3-saturation",
+    "tokens": 3,
+    "bucket": "saturation",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n4-heterogeneous",
+    "tokens": 4,
+    "bucket": "heterogeneous",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n7-uniform",
+    "tokens": 7,
+    "bucket": "uniform",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n8-normal",
+    "tokens": 8,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n16-zero_sign",
+    "tokens": 16,
+    "bucket": "zero_sign",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n64-normal",
+    "tokens": 64,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n256-heterogeneous",
+    "tokens": 256,
+    "bucket": "heterogeneous",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n512-uniform",
+    "tokens": 512,
+    "bucket": "uniform",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n1001-normal",
+    "tokens": 1001,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_split_mixes",
+    "name": "n1024-normal",
+    "tokens": 1024,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001
+    }
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n1-normal",
+    "tokens": 1,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 4096,
+    "splits": 1
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n2-zero_sign",
+    "tokens": 2,
+    "bucket": "zero_sign",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 16,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n3-saturation",
+    "tokens": 3,
+    "bucket": "saturation",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 16,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n4-heterogeneous",
+    "tokens": 4,
+    "bucket": "heterogeneous",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 16,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n7-uniform",
+    "tokens": 7,
+    "bucket": "uniform",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 17,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n8-normal",
+    "tokens": 8,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 16,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n16-zero_sign",
+    "tokens": 16,
+    "bucket": "zero_sign",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 16,
+    "splits": 4
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n64-normal",
+    "tokens": 64,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 4096,
+    "splits": 16
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n256-heterogeneous",
+    "tokens": 256,
+    "bucket": "heterogeneous",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 7168,
+    "splits": 16
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n512-uniform",
+    "tokens": 512,
+    "bucket": "uniform",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 4096,
+    "splits": 16
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n1001-normal",
+    "tokens": 1001,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 4096,
+    "splits": 16
+  },
+  {
+    "op": "pre_big_fuse",
+    "name": "n1024-normal",
+    "tokens": 1024,
+    "bucket": "normal",
+    "scalars": {
+      "mhc_post_mult_value": 2,
+      "mhc_pre_eps": 0.000001,
+      "rms_eps": 0.000001,
+      "mhc_sinkhorn_eps": 0.000001,
+      "sinkhorn_repeat": 20
+    },
+    "hidden": 4096,
+    "splits": 16
+  }
+]

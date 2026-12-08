@@ -1,0 +1,10 @@
+/build/
+/outputs/
+/references/
+/experiments/mhc_input_profiles/model_inputs_timing/inputs/
+/kernels/*/compile/
+__pycache__/
+*.pyc
+*.elf
+*.o
+exec.log*

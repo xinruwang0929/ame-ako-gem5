@@ -1,0 +1,134 @@
+{
+ "n1-normal": {
+  "cycles": 416,
+  "roi_instructions": 355,
+  "extra_fetches": 60,
+  "kernel_instructions": 216,
+  "kernel_extra_fetches": 49,
+  "outside_instructions": 139,
+  "matrix": 57,
+  "tokens": 1,
+  "speedup_vs_001": 10.689903846153847
+ },
+ "n2-zero_sign": {
+  "cycles": 469,
+  "roi_instructions": 385,
+  "extra_fetches": 82,
+  "kernel_instructions": 246,
+  "kernel_extra_fetches": 67,
+  "outside_instructions": 139,
+  "matrix": 61,
+  "tokens": 2,
+  "speedup_vs_001": 10.528784648187633
+ },
+ "n3-saturation": {
+  "cycles": 501,
+  "roi_instructions": 415,
+  "extra_fetches": 84,
+  "kernel_instructions": 276,
+  "kernel_extra_fetches": 69,
+  "outside_instructions": 139,
+  "matrix": 65,
+  "tokens": 3,
+  "speedup_vs_001": 10.706586826347305
+ },
+ "n4-heterogeneous": {
+  "cycles": 327,
+  "roi_instructions": 284,
+  "extra_fetches": 42,
+  "kernel_instructions": 145,
+  "kernel_extra_fetches": 31,
+  "outside_instructions": 139,
+  "matrix": 44,
+  "tokens": 4,
+  "speedup_vs_001": 7.113149847094801
+ },
+ "n7-uniform": {
+  "cycles": 414,
+  "roi_instructions": 337,
+  "extra_fetches": 76,
+  "kernel_instructions": 198,
+  "kernel_extra_fetches": 65,
+  "outside_instructions": 139,
+  "matrix": 73,
+  "tokens": 7,
+  "speedup_vs_001": 14.318840579710145
+ },
+ "n8-normal": {
+  "cycles": 391,
+  "roi_instructions": 327,
+  "extra_fetches": 62,
+  "kernel_instructions": 188,
+  "kernel_extra_fetches": 47,
+  "outside_instructions": 139,
+  "matrix": 73,
+  "tokens": 8,
+  "speedup_vs_001": 7.907928388746803
+ },
+ "n16-zero_sign": {
+  "cycles": 456,
+  "roi_instructions": 413,
+  "extra_fetches": 42,
+  "kernel_instructions": 274,
+  "kernel_extra_fetches": 31,
+  "outside_instructions": 139,
+  "matrix": 131,
+  "tokens": 16,
+  "speedup_vs_001": 6.844298245614035
+ },
+ "n64-normal": {
+  "cycles": 993,
+  "roi_instructions": 929,
+  "extra_fetches": 62,
+  "kernel_instructions": 790,
+  "kernel_extra_fetches": 47,
+  "outside_instructions": 139,
+  "matrix": 479,
+  "tokens": 64,
+  "speedup_vs_001": 8.992950654582074
+ },
+ "n256-heterogeneous": {
+  "cycles": 3057,
+  "roi_instructions": 2993,
+  "extra_fetches": 62,
+  "kernel_instructions": 2854,
+  "kernel_extra_fetches": 47,
+  "outside_instructions": 139,
+  "matrix": 1871,
+  "tokens": 256,
+  "speedup_vs_001": 9.4687602224403
+ },
+ "n512-uniform": {
+  "cycles": 5809,
+  "roi_instructions": 5745,
+  "extra_fetches": 62,
+  "kernel_instructions": 5606,
+  "kernel_extra_fetches": 47,
+  "outside_instructions": 139,
+  "matrix": 3727,
+  "tokens": 512,
+  "speedup_vs_001": 9.577207781029436
+ },
+ "n1001-normal": {
+  "cycles": 11116,
+  "roi_instructions": 11046,
+  "extra_fetches": 68,
+  "kernel_instructions": 10907,
+  "kernel_extra_fetches": 53,
+  "outside_instructions": 139,
+  "matrix": 7294,
+  "tokens": 1001,
+  "speedup_vs_001": 9.784274919035624
+ },
+ "n1024-normal": {
+  "cycles": 11313,
+  "roi_instructions": 11249,
+  "extra_fetches": 62,
+  "kernel_instructions": 11110,
+  "kernel_extra_fetches": 47,
+  "outside_instructions": 139,
+  "matrix": 7439,
+  "tokens": 1024,
+  "speedup_vs_001": 9.63581720144966
+ }
+}
